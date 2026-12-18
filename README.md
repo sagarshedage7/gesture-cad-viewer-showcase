@@ -1,6 +1,6 @@
 # HOLO-CAD (gesture-cad-viewer): A CAD Viewer You Control with Your Hands
 
-<!-- add image: ![HOLO-CAD hero infographic](images/hero-infographic.png) -->
+![HOLO-CAD hero infographic](images/hero-infographic.png)
 <!-- Hero poster: CHALLENGE / SOLUTION / IMPACT layout. Left: a person trying to show a 3D model on a shared screen with a mouse, viewers struggling to follow. Centre: a browser window with a holographic CAD assembly and a hand skeleton overlay from a webcam. Right: "No install, no server, no upload" with format badges STEP, IGES, STL, OBJ, GLTF. -->
 
 Showing a 3D model to someone usually means one person driving a mouse while everyone else says "no, rotate it the other way". Viewing real CAD files usually means installing heavyweight software first.
@@ -76,7 +76,7 @@ flowchart LR
     RE --> SS[Composite screenshot]
 ```
 
-<!-- add image: ![Architecture infographic](images/architecture-infographic.png) -->
+![Architecture infographic](images/architecture-infographic.png)
 <!-- Infographic: a browser frame containing two input lanes (CAD file to OpenCascade WASM / three.js loaders; webcam to MediaPipe hand landmarks to gestures) converging on a 3D render, with a padlock badge "nothing leaves your machine". -->
 
 ### Privacy by design
